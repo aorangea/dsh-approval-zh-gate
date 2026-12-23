@@ -1,0 +1,6 @@
+# dsh-approval-zh-gate bundle patch.
+#
+# 注册审批/提问中文硬校验插件。
+- insert:
+    - id: approval-zh-gate
+      name: 'dsh-approval-zh-gate'

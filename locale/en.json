@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Approval Chinese gate",
+    "description": "Injects a Chinese-language rule for authorization prompts and rejects tool or approval requests whose justification or question text contains no Chinese characters."
+  }
+}
