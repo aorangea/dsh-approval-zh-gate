@@ -1,6 +1,6 @@
 {
   "name": "dsh-approval-zh-gate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "审批与提问的中文硬校验：注入授权语言规则，并在工具预执行、审批请求处拒绝不含汉字的理由或提问。",
   "type": "module",
   "main": "./index.js",
